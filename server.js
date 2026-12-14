@@ -317,7 +317,7 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, () => {
+server.listen(PORT, "0.0.0.0", () => {
   console.log(`Yash Lens Flow is running at http://localhost:${PORT}`);
   console.log(`Admin page: http://localhost:${PORT}/admin.html`);
   if (!ADMIN_KEY) console.warn("ADMIN_KEY is not set. Create a .env file to enable the submissions dashboard.");
